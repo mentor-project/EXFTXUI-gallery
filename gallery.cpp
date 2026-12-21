@@ -1,4 +1,4 @@
-#include "exftxui/Event/Mouse.hpp"
+#include "exftxui/Helper/Mouse.hpp"
 #include "pages/ConfirmDialogPage.hpp"
 #include "pages/ControlsPage.hpp"
 #include "pages/DropdownPage.hpp"
