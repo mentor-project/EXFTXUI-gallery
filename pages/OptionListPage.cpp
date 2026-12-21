@@ -30,13 +30,16 @@ std::string maskToString(std::uint32_t mask, int count)
 
 OptionListPage::OptionListPage()
 {
+    choice_state.setMode(OptionMode::choice);
     choice_state.setEntries(choice_labels);
 
+    single_state.setMode(OptionMode::single);
     single_state.setEntries(single_labels);
     single_state.setCursor(1);
     single_state.toggleCursor();
     single_state.setCursor(0);
 
+    multiple_state.setMode(OptionMode::multiple);
     multiple_state.setEntries(multiple_labels);
     multiple_state.setCursor(0);
     multiple_state.toggleCursor();

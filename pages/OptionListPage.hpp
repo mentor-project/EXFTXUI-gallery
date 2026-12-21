@@ -45,9 +45,9 @@ private:
         "Sync scroll",
     };
 
-    exftxui::OptionListState choice_state{exftxui::OptionMode::choice};
-    exftxui::OptionListState single_state{exftxui::OptionMode::single};
-    exftxui::OptionListState multiple_state{exftxui::OptionMode::multiple};
+    exftxui::OptionListState choice_state;
+    exftxui::OptionListState single_state;
+    exftxui::OptionListState multiple_state;
 
     int active_list    = 0;
     std::string picked = "(none)";
