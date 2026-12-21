@@ -1,0 +1,3 @@
+[submodule "EXFTXUI"]
+	path = EXFTXUI
+	url = git@github.com:mentor-project/EXFTXUI.git
